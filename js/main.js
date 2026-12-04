@@ -231,6 +231,26 @@ document.addEventListener('DOMContentLoaded', function () {
             title: '萍乡黎府',
             sub: '江西萍乡 · 苏式合院 · 庭院水景',
             imgs: schemeImgs('萍乡黎府', 8)
+        },
+        '衡阳邓府': {
+            title: '衡阳邓府',
+            sub: '湖南衡阳 · 新中式合院 · 庭院水景',
+            imgs: schemeImgs('衡阳邓府', 1)
+        },
+        '揭阳张府': {
+            title: '揭阳张府',
+            sub: '广东揭阳 · 三层合院 · 内天井',
+            imgs: schemeImgs('揭阳张府', 3)
+        },
+        '怀化胡府': {
+            title: '怀化胡府',
+            sub: '湖南怀化 · 四合院落 · 门楼影壁',
+            imgs: schemeImgs('怀化胡府', 7)
+        },
+        '岳阳许府': {
+            title: '岳阳许府',
+            sub: '湖南岳阳 · 合院园林 · 廊桥水景',
+            imgs: schemeImgs('岳阳许府', 8)
         }
     };
 
@@ -260,6 +280,11 @@ document.addEventListener('DOMContentLoaded', function () {
             for (var i = 0; i < btns.length; i++) {
                 btns[i].classList.toggle('is-active', i === idx);
             }
+            var prev = lb.querySelector('[data-lb-prev]');
+            var next = lb.querySelector('[data-lb-next]');
+            var single = imgs.length < 2;
+            if (prev) prev.hidden = single;
+            if (next) next.hidden = single;
             preloadNear();
         }
 
