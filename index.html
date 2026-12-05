@@ -43,7 +43,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 
     <!-- Styles -->
-    <link rel="stylesheet" href="css/style.css?v=20261204b">
+    <link rel="stylesheet" href="css/style.css?v=20261205">
 
     <!-- Schema.org -->
     <script type="application/ld+json">
@@ -440,25 +440,18 @@
         </section>
 
         <!-- ===== Film 宣传片 ===== -->
-        <!-- 视频就位后：删除 .film-center 与 .film-veil 两个装饰层，
-             将 <img> 换成 <video controls preload="metadata" poster="images/film-poster.jpg" src="images/film.mp4"></video> -->
         <section class="section section-dark film-section" id="film">
             <div class="container">
                 <div class="section-header">
                     <span class="section-tag">承古映像</span>
                     <h2 class="section-title">宣传片 · 光影里的营造</h2>
-                    <p class="section-desc">从图纸放线到飞檐落瓦，用镜头记录一座四合院的诞生。品牌宣传片正在制作中，敬请期待。</p>
+                    <p class="section-desc">从图纸放线到飞檐落瓦，用镜头记录一座中式院子的诞生。点击播放，看看承古的院子是怎么长出来的。</p>
                 </div>
-                <div class="film-frame">
-                    <img src="images/case-庭院夜景.jpg" alt="宣传片预告画面：中式庭院夜景" loading="lazy">
-                    <div class="film-veil" aria-hidden="true"></div>
-                    <span class="film-badge">FILM · 即将上线</span>
-                    <div class="film-center" aria-hidden="true">
-                        <div class="film-play">
-                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                        </div>
-                        <p class="film-tip">宣传片即将上线 · 敬请期待</p>
-                    </div>
+                <div class="film-frame film-video">
+                    <video id="filmVideo" controls playsinline preload="metadata" poster="images/case-庭院夜景.jpg">
+                        <source src="images/film.mp4" type="video/mp4">
+                        您的浏览器暂不支持视频播放，可 <a href="images/film.mp4">点此下载观看</a>。
+                    </video>
                     <span class="film-meta" aria-hidden="true">承古映像 · 2026</span>
                 </div>
             </div>
@@ -699,6 +692,6 @@
 
     <script src="js/three-bg.js"></script>
     <script src="js/falling-leaves.js"></script>
-    <script src="js/main.js?v=20261204b"></script>
+    <script src="js/main.js?v=20261205"></script>
 </body>
 </html>
