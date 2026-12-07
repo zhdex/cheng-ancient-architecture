@@ -20,4 +20,4 @@ Allow: /
 User-agent: *
 Disallow: /node_modules/
 
-Sitemap: https://www.chenggujianzhu.com/sitemap.xml
+Sitemap: https://www.chenggujianzhu.cn/sitemap.xml
