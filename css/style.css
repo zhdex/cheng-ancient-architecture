@@ -2670,3 +2670,200 @@ body.lightbox-open {
     }
 }
 
+/* ===== 竖版（手机）整体排版打磨 ===== */
+@media (max-width: 768px) {
+    /* 首屏 */
+    .hero {
+        min-height: 88vh;
+    }
+
+    .hero-scroll {
+        display: none;
+    }
+
+    .hero-content {
+        padding: 92px 20px 44px;
+    }
+
+    .hero-tag {
+        font-size: 11px;
+        letter-spacing: 2px;
+        margin-bottom: 16px;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 8.2vw, 44px);
+        line-height: 1.16;
+        letter-spacing: 0;
+        margin-bottom: 16px;
+        max-width: none;
+    }
+
+    .hero h1 .line {
+        transform: translateY(24px);
+    }
+
+    .hero h1 .line + .line {
+        margin-top: 2px;
+    }
+
+    .hero-desc {
+        font-size: 15px;
+        line-height: 1.7;
+        color: rgba(250, 249, 246, 0.66);
+        max-width: none;
+        margin-bottom: 26px;
+    }
+
+    .hero-actions {
+        margin-bottom: 30px;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        gap: 10px 0;
+        padding-top: 6px;
+    }
+
+    .hero-stat {
+        flex: 1 0 33.33%;
+        padding: 0 4px 10px;
+        border-left: none;
+        text-align: center;
+    }
+
+    .hero-stat-num {
+        font-size: 34px;
+    }
+
+    .hero-stat-label {
+        font-size: 11px;
+        letter-spacing: 0.5px;
+    }
+
+    /* 背景图取景偏向月洞门 */
+    .hero-bg img {
+        object-position: 62% center;
+    }
+
+    .hero-bg img.loaded {
+        opacity: 0.5;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(12, 10, 9, 0.42) 0%,
+            rgba(12, 10, 9, 0.2) 35%,
+            rgba(12, 10, 9, 0.72) 72%,
+            rgba(12, 10, 9, 0.94) 100%
+        );
+    }
+
+    /* 板块留白收紧 */
+    .section {
+        padding: 56px 0;
+    }
+
+    .section-header {
+        margin-bottom: 34px;
+    }
+
+    .section-title {
+        letter-spacing: 0;
+        line-height: 1.18;
+    }
+
+    .section-desc {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-top: 12px;
+    }
+
+    /* 案例卡：竖版改 4:3，文字不挤 */
+    .case-card {
+        aspect-ratio: 4 / 3;
+    }
+
+    .case-card.case-open .case-info {
+        padding: 16px;
+    }
+
+    .case-title {
+        font-size: 19px;
+        margin-bottom: 2px;
+    }
+
+    .case-desc {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .case-meta {
+        gap: 5px;
+        margin-top: 8px;
+    }
+
+    .case-meta span {
+        font-size: 10px;
+        padding: 2px 6px;
+    }
+
+    .case-hint {
+        margin-top: 8px;
+        font-size: 11px;
+    }
+
+    .scheme-badge,
+    .case-tag {
+        font-size: 10px;
+        padding: 3px 8px;
+        top: 10px;
+        left: 10px;
+    }
+
+    .cases-note {
+        margin-top: 18px;
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    /* 宣传片 */
+    .film-frame {
+        border-radius: 6px;
+    }
+
+    .film-meta {
+        top: 10px;
+        right: 10px;
+        font-size: 10px;
+    }
+
+    /* 页脚 */
+    .footer-grid {
+        gap: 28px;
+    }
+}
+
+@media (max-width: 420px) {
+    .hero h1 {
+        font-size: clamp(25px, 7.6vw, 32px);
+    }
+
+    .hero-stat-num {
+        font-size: 30px;
+    }
+
+    .hero-content {
+        padding: 84px 16px 40px;
+    }
+
+    .case-card.case-open .case-title {
+        font-size: 18px;
+    }
+
+    .case-desc {
+        display: block;
+    }
+}
+
