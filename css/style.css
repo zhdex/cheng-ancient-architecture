@@ -2906,7 +2906,7 @@ body.lightbox-open {
     color: var(--ink);
     background-color: #f6eee0;
     background-image:
-        linear-gradient(180deg, rgba(249, 243, 232, 0.72), rgba(245, 236, 220, 0.78)),
+        linear-gradient(180deg, rgba(249, 243, 232, 0.78), rgba(246, 237, 222, 0.85)),
         url("../images/bg-ink-wide.jpg"),
         radial-gradient(900px 430px at 78% 6%, rgba(214, 168, 96, 0.24), transparent 62%),
         radial-gradient(760px 420px at 10% 94%, rgba(180, 140, 90, 0.16), transparent 62%),
@@ -3174,9 +3174,9 @@ body.lightbox-open {
 
 
 /* 三个浅金墨板块各取不同构图位置，避免同图重复感 */
-#services.section-dark { background-position: center 28%; }
+#services.section-dark { background-position: center 18%; }
 #film.section-dark { background-position: center 52%; }
-#process.section-dark { background-position: center 76%; }
+#process.section-dark { background-position: center 88%; }
 
 @media (max-width: 768px) {
     #services.section-dark { background-position: center top; }
