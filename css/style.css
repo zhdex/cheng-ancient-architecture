@@ -3183,3 +3183,9 @@ body.lightbox-open {
     #film.section-dark { background-position: center 40%; }
     #process.section-dark { background-position: center 70%; }
 }
+/* 页脚配乐署名 */
+.footer-credit {
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    opacity: 0.5;
+}
