@@ -2903,10 +2903,144 @@ body.lightbox-open {
 
 /* ===== 金墨深棕底（替代纯黑，留好换山水图的接口） ===== */
 .section-dark {
-    background:
-        radial-gradient(1100px 560px at 18% 0%, rgba(196, 154, 92, 0.16), transparent 62%),
-        radial-gradient(820px 460px at 88% 100%, rgba(160, 108, 58, 0.14), transparent 62%),
-        linear-gradient(165deg, #2a1e15 0%, #221811 46%, #19110c 100%);
+    color: var(--ink);
+    background-color: #f6eee0;
+    background-image:
+        linear-gradient(180deg, rgba(248, 241, 229, 0.84), rgba(244, 234, 216, 0.88)),
+        url("../images/bg-ink-wide.jpg"),
+        radial-gradient(900px 430px at 78% 6%, rgba(214, 168, 96, 0.24), transparent 62%),
+        radial-gradient(760px 420px at 10% 94%, rgba(180, 140, 90, 0.16), transparent 62%),
+        linear-gradient(180deg, #f8f1e5 0%, #f3e9d8 55%, #eee1cc 100%);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.section-dark .section-title,
+.section-dark .section-header h2 {
+    color: var(--ink);
+}
+
+.section-dark .section-desc {
+    color: var(--stone);
+    font-size: 18px;
+}
+
+.section-dark .section-tag {
+    color: var(--gold-dark);
+}
+
+.section-dark .section-tag::before {
+    background: var(--gold);
+}
+
+.section-dark .section-header::after {
+    background: linear-gradient(90deg, rgba(140, 105, 60, 0.45), transparent);
+}
+
+/* 卡片随浅底重排 */
+.section-dark .service-card {
+    background: rgba(255, 253, 248, 0.55);
+    border: 1px solid rgba(140, 105, 60, 0.16);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+.section-dark .service-card:hover {
+    background: rgba(255, 253, 248, 0.82);
+}
+
+.section-dark .service-num {
+    color: var(--gold-dark);
+    font-size: 12px;
+}
+
+.section-dark .service-card h3 {
+    color: var(--ink);
+    font-size: 22px;
+}
+
+.section-dark .service-card p {
+    color: var(--stone);
+    font-size: 15px;
+}
+
+.section-dark .service-list li {
+    color: rgba(70, 58, 46, 0.66);
+    border-bottom: 1px solid rgba(140, 105, 60, 0.14);
+    font-size: 15px;
+    padding: 7px 0;
+}
+
+.section-dark .service-card:hover .service-list li {
+    color: rgba(40, 32, 24, 0.86);
+}
+
+.section-dark .process-num {
+    color: var(--gold-dark);
+    font-size: 13px;
+}
+
+.section-dark .process-item h3 {
+    color: var(--ink);
+    font-size: 21px;
+}
+
+.section-dark .process-item p {
+    color: var(--stone);
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.section-dark .process-item::after {
+    background: rgba(140, 105, 60, 0.22);
+}
+
+.section-dark .process-grid::before {
+    background: rgba(140, 105, 60, 0.18);
+}
+
+.section-dark .film-frame {
+    border-color: rgba(140, 105, 60, 0.35);
+    background: rgba(255, 253, 248, 0.5);
+    box-shadow: 0 30px 80px rgba(90, 60, 25, 0.18);
+}
+
+/* 竖版：图换竖构图（有图后把 url 填进这里即可） */
+@media (max-width: 768px) {
+    .section-dark {
+        background-image:
+            linear-gradient(180deg, rgba(248, 241, 229, 0.86), rgba(243, 232, 214, 0.9)),
+            url("../images/bg-ink-tall.jpg"),
+            radial-gradient(560px 320px at 80% 4%, rgba(214, 168, 96, 0.22), transparent 62%),
+            linear-gradient(180deg, #f8f1e5 0%, #f2e7d6 60%, #ecdfc9 100%);
+        background-position: center top;
+    }
+
+    .section-dark .section-desc {
+        font-size: 15px;
+    }
+
+    .section-dark .service-card h3 {
+        font-size: 20px;
+    }
+
+    .section-dark .service-list li,
+    .section-dark .service-card p,
+    .section-dark .process-item p {
+        font-size: 14px;
+    }
+
+    .section-dark .process-item h3 {
+        font-size: 19px;
+    }
+}
+
+/* 首屏竖版取景（横竖两套观感） */
+@media (max-width: 768px) {
+    .hero-bg img {
+        object-position: 62% center;
+    }
 }
 
 .cta-section,
