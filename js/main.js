@@ -352,6 +352,56 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     })();
 
+    // ===== 宣传片配乐（images/bgm.mp3 就位后自动出现开关） =====
+    (function () {
+        var video = document.getElementById('filmVideo');
+        var bgm = document.getElementById('filmBgm');
+        var btn = document.getElementById('filmMusic');
+        if (!video || !bgm || !btn) return;
+
+        var ready = false;
+
+        function markReady() {
+            ready = true;
+            btn.hidden = false;
+        }
+
+        bgm.addEventListener('canplaythrough', markReady);
+        bgm.addEventListener('loadeddata', markReady);
+        bgm.addEventListener('error', function () {
+            ready = false;
+            btn.hidden = true;
+        });
+
+        btn.addEventListener('click', function () {
+            if (!ready) return;
+            if (bgm.paused) {
+                bgm.volume = 0.5;
+                var p = bgm.play();
+                if (p && p.catch) p.catch(function () { });
+                btn.textContent = '配乐：开';
+                btn.setAttribute('aria-pressed', 'true');
+            } else {
+                bgm.pause();
+                btn.textContent = '配乐：关';
+                btn.setAttribute('aria-pressed', 'false');
+            }
+        });
+
+        video.addEventListener('play', function () {
+            if (ready && bgm.paused && btn.getAttribute('aria-pressed') === 'true') {
+                var p = bgm.play();
+                if (p && p.catch) p.catch(function () { });
+            }
+        });
+
+        video.addEventListener('pause', function () {
+            if (ready && !bgm.paused) bgm.pause();
+        });
+
+        bgm.load();
+    })();
+
     // ===== GSAP 动效 =====
     var gsapLoaded = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
 

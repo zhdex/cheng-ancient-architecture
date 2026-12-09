@@ -13,6 +13,8 @@
 :root {
     /* 中式美学色板 */
     --ink: #0c0a09;
+    --ink-bg: #1b1410;
+    --ink-bg-deep: #130f0c;
     --ink-warm: #1a1816;
     --paper: #faf9f6;
     --paper-warm: #f5f2ed;
@@ -128,7 +130,7 @@ body {
 .nav-logo-mark {
     width: 32px;
     height: 32px;
-    background: var(--ink);
+    background: var(--ink-bg);
     color: var(--gold);
     border-radius: 6px;
     display: flex;
@@ -206,7 +208,7 @@ body {
 }
 
 .nav-cta {
-    background: var(--ink);
+    background: var(--ink-bg);
     color: var(--paper);
     padding: 8px 20px;
     border-radius: 6px;
@@ -239,7 +241,7 @@ body {
 .nav-toggle span {
     width: 20px;
     height: 1.5px;
-    background: var(--ink);
+    background: var(--ink-bg);
     transition: all 0.3s var(--ease-out);
     transform-origin: center;
 }
@@ -263,7 +265,7 @@ body {
     align-items: flex-end;
     position: relative;
     overflow: hidden;
-    background: var(--ink);
+    background: var(--ink-bg);
 }
 
 .hero-bg {
@@ -490,7 +492,7 @@ body {
 }
 
 .btn-dark {
-    background: var(--ink);
+    background: var(--ink-bg);
     color: var(--paper);
 }
 
@@ -519,7 +521,7 @@ body {
 }
 
 .section-dark {
-    background: var(--ink);
+    background: var(--ink-bg);
     color: var(--paper);
 }
 
@@ -724,7 +726,7 @@ body {
     border-radius: 8px;
     overflow: hidden;
     position: relative;
-    background: var(--ink);
+    background: var(--ink-bg);
 }
 
 .visual-main img {
@@ -805,7 +807,7 @@ body {
 }
 
 .service-card {
-    background: var(--ink);
+    background: var(--ink-bg);
     padding: 40px 24px;
     transition: all 0.4s var(--ease-out);
     position: relative;
@@ -1180,7 +1182,7 @@ body {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: var(--ink);
+    background: var(--ink-bg);
     color: var(--paper);
     display: flex;
     align-items: center;
@@ -1260,7 +1262,7 @@ body {
 
 /* ===== CTA Section ===== */
 .cta-section {
-    background: var(--ink);
+    background: var(--ink-bg);
     padding: 80px 0;
     text-align: center;
     position: relative;
@@ -1518,7 +1520,7 @@ body {
     right: 28px;
     width: 44px;
     height: 44px;
-    background: var(--ink);
+    background: var(--ink-bg);
     color: var(--paper);
     border: none;
     border-radius: 8px;
@@ -2079,7 +2081,7 @@ img.loaded {
     bottom: 32px;
     left: 50%;
     transform: translateX(-50%) translateY(20px);
-    background: var(--ink);
+    background: var(--ink-bg);
     color: var(--paper);
     padding: 14px 28px;
     border-radius: 8px;
@@ -2299,6 +2301,38 @@ img.loaded {
     height: 100%;
     object-fit: cover;
     background: #000;
+}
+
+/* 配乐开关 */
+.film-music {
+    position: absolute;
+    top: 16px;
+    left: 18px;
+    z-index: 3;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: rgba(250, 249, 246, 0.85);
+    background: rgba(18, 12, 9, 0.55);
+    border: 1px solid rgba(250, 249, 246, 0.22);
+    border-radius: 4px;
+    padding: 5px 12px;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    transition: background 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.film-music:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--paper);
+}
+
+.film-music[aria-pressed="true"] {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--paper);
 }
 
 @media (max-width: 768px) {
@@ -2864,6 +2898,143 @@ body.lightbox-open {
 
     .case-desc {
         display: block;
+    }
+}
+
+/* ===== 金墨深棕底（替代纯黑，留好换山水图的接口） ===== */
+.section-dark {
+    background:
+        radial-gradient(1100px 560px at 18% 0%, rgba(196, 154, 92, 0.16), transparent 62%),
+        radial-gradient(820px 460px at 88% 100%, rgba(160, 108, 58, 0.14), transparent 62%),
+        linear-gradient(165deg, #2a1e15 0%, #221811 46%, #19110c 100%);
+}
+
+.cta-section,
+.footer {
+    background:
+        radial-gradient(900px 440px at 18% 0%, rgba(176, 141, 87, 0.10), transparent 62%),
+        linear-gradient(165deg, #1c1511 0%, #150f0c 100%);
+}
+
+/* 首屏小标签：金色 + 加大 */
+.hero-tag {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.hero-tag::before {
+    background: var(--gold);
+    width: 36px;
+}
+
+/* 版块小标签加大 */
+.section-tag {
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin-bottom: 14px;
+}
+
+/* 关于我们：金色对仗小标题 */
+.about-motto {
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: clamp(16px, 1.75vw, 24px);
+    line-height: 1.8;
+    letter-spacing: 2px;
+    color: var(--ink);
+    margin: 0 auto 40px;
+    padding: 16px 8px;
+    max-width: 1040px;
+    border-top: 1px solid var(--border-gold);
+    border-bottom: 1px solid var(--border-gold);
+}
+
+.about-motto .motto-line {
+    display: block;
+}
+
+.about-motto em {
+    font-style: normal;
+    font-weight: 700;
+    color: var(--gold-dark);
+}
+
+/* 关于我们：重点项目清单 */
+.about-projects {
+    list-style: none;
+    margin: 4px 0 16px;
+    padding: 0;
+    display: grid;
+    gap: 5px;
+}
+
+.about-projects li {
+    position: relative;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--stone);
+    padding-left: 18px;
+}
+
+.about-projects li::before {
+    content: '';
+    position: absolute;
+    left: 2px;
+    top: 0.74em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    opacity: 0.55;
+}
+
+/* 初心段落 */
+.about-ideal {
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-left: 3px solid var(--gold);
+    background: var(--paper-warm);
+    color: var(--stone);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.about-ideal strong {
+    color: var(--gold-dark);
+}
+
+@media (min-width: 769px) {
+    .hero-desc {
+        font-size: 18px;
+        line-height: 1.72;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-motto {
+        font-size: 16px;
+        letter-spacing: 1px;
+        line-height: 1.8;
+        padding: 12px 4px;
+        margin-bottom: 22px;
+    }
+
+    .section-tag {
+        font-size: 13px;
+        letter-spacing: 4px;
+    }
+
+    .about-projects li {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .about-ideal {
+        font-size: 13px;
+        padding: 12px 14px;
     }
 }
 
