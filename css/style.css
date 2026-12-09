@@ -1634,6 +1634,13 @@ body {
 }
 
 @media (max-width: 768px) {
+    /* 手机上关闭导航毛玻璃：backdrop-filter 会成为 fixed 子元素的包含块，导致菜单被裁在导航条内 */
+    .nav {
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        background: rgba(247, 241, 230, 0.96);
+    }
+
     /* Nav mobile */
     .nav-links {
         position: fixed;
@@ -1641,17 +1648,21 @@ body {
         left: 0;
         right: 0;
         bottom: 0;
-        background: rgba(255, 255, 255, 0.99);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
+        display: flex;
         flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 28px;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 0;
+        padding: 92px 26px 40px;
+        overflow-y: auto;
+        background:
+            linear-gradient(180deg, rgba(251, 246, 236, 0.96) 0%, rgba(245, 235, 218, 0.97) 100%),
+            url("../images/bg-ink-tall.jpg") center top / cover no-repeat;
         transform: translateX(100%);
         opacity: 0;
         visibility: hidden;
-        transition: all 0.4s var(--ease-out);
+        transition: transform 0.45s var(--ease-out), opacity 0.35s var(--ease-out);
+        z-index: 120;
     }
 
     .nav-links.active {
@@ -1660,16 +1671,49 @@ body {
         visibility: visible;
     }
 
+    .nav-links li {
+        list-style: none;
+    }
+
     .nav-links a {
-        font-size: 20px;
+        display: block;
+        padding: 15px 6px;
+        font-family: var(--font-display);
+        font-size: 21px;
         font-weight: 600;
+        letter-spacing: 2px;
+        color: var(--ink);
+        text-align: left;
+        border-bottom: 1px solid rgba(140, 105, 60, 0.16);
+    }
+
+    .nav-links a::after {
+        display: none;
+    }
+
+    .nav-links a:active,
+    .nav-links a:hover {
+        color: var(--gold-dark);
+        background: rgba(176, 141, 87, 0.08);
     }
 
     .nav-phone {
-        font-size: 18px !important;
-        margin-top: 12px;
-        padding-top: 16px;
-        border-top: 1px solid var(--border);
+        margin-top: 24px;
+        padding: 13px 0 !important;
+        text-align: center;
+        font-size: 17px !important;
+        letter-spacing: 1px;
+        color: var(--gold-dark) !important;
+        border: 1px solid var(--gold) !important;
+        border-radius: 6px;
+        background: rgba(255, 253, 248, 0.6);
+    }
+
+    /* 菜单打开时，品牌与汉堡按钮保持在上层 */
+    .nav-brand,
+    .nav-toggle {
+        position: relative;
+        z-index: 130;
     }
 
     .nav-toggle {
@@ -2303,37 +2347,7 @@ img.loaded {
     background: #000;
 }
 
-/* 配乐开关 */
-.film-music {
-    position: absolute;
-    top: 16px;
-    left: 18px;
-    z-index: 3;
-    font-family: inherit;
-    font-size: 12px;
-    letter-spacing: 1px;
-    color: rgba(250, 249, 246, 0.85);
-    background: rgba(18, 12, 9, 0.55);
-    border: 1px solid rgba(250, 249, 246, 0.22);
-    border-radius: 4px;
-    padding: 5px 12px;
-    cursor: pointer;
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    transition: background 0.3s, border-color 0.3s, color 0.3s;
-}
 
-.film-music:hover {
-    background: var(--gold);
-    border-color: var(--gold);
-    color: var(--paper);
-}
-
-.film-music[aria-pressed="true"] {
-    background: var(--gold);
-    border-color: var(--gold);
-    color: var(--paper);
-}
 
 @media (max-width: 768px) {
     .film-frame {
@@ -3075,19 +3089,24 @@ body.lightbox-open {
 .about-motto {
     text-align: center;
     font-family: var(--font-display);
-    font-size: clamp(16px, 1.75vw, 24px);
+    font-size: clamp(13px, 1.62vw, 22px);
     line-height: 1.8;
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
     color: var(--ink);
     margin: 0 auto 40px;
     padding: 16px 8px;
-    max-width: 1040px;
+    max-width: 1120px;
     border-top: 1px solid var(--border-gold);
     border-bottom: 1px solid var(--border-gold);
 }
 
 .about-motto .motto-line {
     display: block;
+    white-space: nowrap;
+}
+
+.m-br {
+    display: none;
 }
 
 .about-motto em {
@@ -3149,11 +3168,19 @@ body.lightbox-open {
 
 @media (max-width: 768px) {
     .about-motto {
-        font-size: 16px;
+        font-size: 15px;
         letter-spacing: 1px;
-        line-height: 1.8;
+        line-height: 1.9;
         padding: 12px 4px;
         margin-bottom: 22px;
+    }
+
+    .about-motto .motto-line {
+        white-space: normal;
+    }
+
+    .m-br {
+        display: inline;
     }
 
     .section-tag {
@@ -3182,10 +3209,4 @@ body.lightbox-open {
     #services.section-dark { background-position: center top; }
     #film.section-dark { background-position: center 40%; }
     #process.section-dark { background-position: center 70%; }
-}
-/* 页脚配乐署名 */
-.footer-credit {
-    font-size: 11px;
-    letter-spacing: 0.3px;
-    opacity: 0.5;
 }
