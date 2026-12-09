@@ -3210,3 +3210,20 @@ body.lightbox-open {
     #film.section-dark { background-position: center 40%; }
     #process.section-dark { background-position: center 70%; }
 }
+
+/* 关于我们：标题下的导语段 */
+.about-lead {
+    max-width: 760px;
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--stone);
+    margin-top: 18px;
+}
+
+@media (max-width: 768px) {
+    .about-lead {
+        font-size: 14px;
+        line-height: 1.85;
+        margin-top: 14px;
+    }
+}
