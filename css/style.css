@@ -3304,3 +3304,70 @@ body.lightbox-open {
 .footer .nav-logo-mark {
     color: var(--paper);
 }
+/* ===== 正文字号整体加一号（桌面） ===== */
+@media (min-width: 769px) {
+    body { font-size: 17px; }
+
+    .hero-desc { font-size: 19px; }
+    .section-desc { font-size: 19px; }
+    .about-lead { font-size: 17px; }
+    .about-narrative p { font-size: 17px; }
+    .about-projects li { font-size: 15px; }
+    .about-ideal { font-size: 15px; }
+
+    .case-loc { font-size: 13px; }
+    .case-desc { font-size: 14px; }
+    .case-meta span { font-size: 12px; }
+    .case-hint { font-size: 13px; }
+
+    .service-card p,
+    .service-list li,
+    .process-item p { font-size: 16px; }
+
+    .section-dark .service-card p,
+    .section-dark .service-list li,
+    .section-dark .process-item p { font-size: 16px; }
+
+    .faq-q { font-size: 17px; }
+    .faq-a p { font-size: 16px; }
+
+    .footer-brand p,
+    .footer-col a,
+    .footer-col p,
+    .footer-bottom p { font-size: 15px; }
+
+    .nav-links a { font-size: 15px; }
+    .btn { font-size: 15px; }
+}
+
+/* 手机端同步加一号 */
+@media (max-width: 768px) {
+    body { font-size: 16px; }
+
+    .section-desc { font-size: 16px; }
+    .hero-desc { font-size: 16px; }
+    .about-lead { font-size: 15px; }
+    .about-narrative p { font-size: 15px; }
+    .about-projects li { font-size: 14px; }
+    .about-ideal { font-size: 14px; }
+
+    .case-desc { font-size: 13px; }
+    .case-meta span { font-size: 11px; }
+    .case-hint { font-size: 12px; }
+
+    .service-card p,
+    .service-list li,
+    .process-item p { font-size: 15px; }
+
+    .section-dark .service-card p,
+    .section-dark .service-list li,
+    .section-dark .process-item p { font-size: 15px; }
+
+    .faq-q { font-size: 16px; }
+    .faq-a p { font-size: 15px; }
+
+    .footer-brand p,
+    .footer-col a,
+    .footer-col p,
+    .footer-bottom p { font-size: 14px; }
+}
