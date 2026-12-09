@@ -164,7 +164,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // contactForm removed — no form on page
 
     // ===== 3D 卡片鼠标倾斜 =====
-    document.querySelectorAll('.case-card, .adv-item, .testi-card').forEach(function (card) {
+    document.querySelectorAll('.case-card, .adv-item').forEach(function (card) {
         card.addEventListener('mousemove', function (e) {
             var rect = this.getBoundingClientRect();
             var x = e.clientX - rect.left;
@@ -408,7 +408,6 @@ document.addEventListener('DOMContentLoaded', function () {
             { sel: '.scheme-card', trigger: '.schemes-grid', from: { opacity: 0, y: 40, scale: 0.97 }, stagger: 0.06 },
             { sel: '.adv-item', trigger: '.adv-grid', from: { opacity: 0, y: 30 }, stagger: 0.08 },
             { sel: '.process-item', trigger: '.process-grid', from: { opacity: 0, y: 30 }, stagger: 0.1 },
-            { sel: '.testi-card', trigger: '.testi-grid', from: { opacity: 0, y: 30 }, stagger: 0.1 },
             { sel: '.faq-item', trigger: '.faq-list', from: { opacity: 0, x: -20 }, stagger: 0.08 },
             { sel: '.film-frame', trigger: '.film-frame', from: { opacity: 0, y: 40, scale: 0.98 }, stagger: 0.1 },
         ];
@@ -482,7 +481,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // 给所有区块添加淡入效果
         var animateEls = document.querySelectorAll(
-            '.service-card, .case-card, .scheme-card, .adv-item, .process-item, .testi-card, .faq-item, .highlight-card, .film-frame'
+            '.service-card, .case-card, .scheme-card, .adv-item, .process-item, .faq-item, .highlight-card, .film-frame'
         );
         animateEls.forEach(function (el) {
             el.style.opacity = '0';
