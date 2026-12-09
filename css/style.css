@@ -3231,7 +3231,7 @@ body.lightbox-open {
 #services.section-dark {
     background-image:
         linear-gradient(180deg, rgba(250, 245, 235, 0.80), rgba(247, 238, 224, 0.86)),
-        url("../images/bg-ink-a.jpg");
+        url("../images/bg-ink-d.jpg");
     background-position: center;
 }
 
@@ -3253,7 +3253,7 @@ body.lightbox-open {
     #services.section-dark {
         background-image:
             linear-gradient(180deg, rgba(250, 245, 235, 0.82), rgba(247, 238, 224, 0.88)),
-            url("../images/bg-ink-a-tall.jpg");
+            url("../images/bg-ink-d-tall.jpg");
         background-position: center top;
     }
 
@@ -3270,4 +3270,37 @@ body.lightbox-open {
             url("../images/bg-ink-c-tall.jpg");
         background-position: center top;
     }
+}
+/* ===== 页脚深棕底：文字改为浅色，修复黑字黑底 ===== */
+.footer {
+    color: rgba(250, 249, 246, 0.86);
+}
+
+.footer .nav-logo-text,
+.footer-brand .nav-logo-text {
+    color: var(--paper);
+}
+
+.footer-col h4 {
+    color: var(--gold-light);
+    letter-spacing: 2px;
+}
+
+.footer-brand p,
+.footer-col p,
+.footer-col a,
+.footer-bottom p {
+    color: rgba(250, 249, 246, 0.62);
+}
+
+.footer-col a:hover {
+    color: var(--gold-light);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(250, 249, 246, 0.12);
+}
+
+.footer .nav-logo-mark {
+    color: var(--paper);
 }
