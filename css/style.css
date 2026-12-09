@@ -2906,7 +2906,7 @@ body.lightbox-open {
     color: var(--ink);
     background-color: #f6eee0;
     background-image:
-        linear-gradient(180deg, rgba(248, 241, 229, 0.84), rgba(244, 234, 216, 0.88)),
+        linear-gradient(180deg, rgba(249, 243, 232, 0.72), rgba(245, 236, 220, 0.78)),
         url("../images/bg-ink-wide.jpg"),
         radial-gradient(900px 430px at 78% 6%, rgba(214, 168, 96, 0.24), transparent 62%),
         radial-gradient(760px 420px at 10% 94%, rgba(180, 140, 90, 0.16), transparent 62%),
@@ -3010,7 +3010,7 @@ body.lightbox-open {
 @media (max-width: 768px) {
     .section-dark {
         background-image:
-            linear-gradient(180deg, rgba(248, 241, 229, 0.86), rgba(243, 232, 214, 0.9)),
+            linear-gradient(180deg, rgba(249, 243, 232, 0.76), rgba(244, 234, 216, 0.82)),
             url("../images/bg-ink-tall.jpg"),
             radial-gradient(560px 320px at 80% 4%, rgba(214, 168, 96, 0.22), transparent 62%),
             linear-gradient(180deg, #f8f1e5 0%, #f2e7d6 60%, #ecdfc9 100%);
@@ -3172,3 +3172,14 @@ body.lightbox-open {
     }
 }
 
+
+/* 三个浅金墨板块各取不同构图位置，避免同图重复感 */
+#services.section-dark { background-position: center 28%; }
+#film.section-dark { background-position: center 52%; }
+#process.section-dark { background-position: center 76%; }
+
+@media (max-width: 768px) {
+    #services.section-dark { background-position: center top; }
+    #film.section-dark { background-position: center 40%; }
+    #process.section-dark { background-position: center 70%; }
+}
