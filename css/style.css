@@ -3227,3 +3227,47 @@ body.lightbox-open {
         margin-top: 14px;
     }
 }
+/* ===== 三个浅金墨板块各用一幅山水（水墨 / 水彩 / 浅绛金碧） ===== */
+#services.section-dark {
+    background-image:
+        linear-gradient(180deg, rgba(250, 245, 235, 0.80), rgba(247, 238, 224, 0.86)),
+        url("../images/bg-ink-a.jpg");
+    background-position: center;
+}
+
+#film.section-dark {
+    background-image:
+        linear-gradient(180deg, rgba(250, 246, 238, 0.74), rgba(246, 238, 226, 0.82)),
+        url("../images/bg-ink-b.jpg");
+    background-position: center;
+}
+
+#process.section-dark {
+    background-image:
+        linear-gradient(180deg, rgba(250, 244, 232, 0.82), rgba(246, 236, 220, 0.88)),
+        url("../images/bg-ink-c.jpg");
+    background-position: center;
+}
+
+@media (max-width: 768px) {
+    #services.section-dark {
+        background-image:
+            linear-gradient(180deg, rgba(250, 245, 235, 0.82), rgba(247, 238, 224, 0.88)),
+            url("../images/bg-ink-a-tall.jpg");
+        background-position: center top;
+    }
+
+    #film.section-dark {
+        background-image:
+            linear-gradient(180deg, rgba(250, 246, 238, 0.76), rgba(246, 238, 226, 0.84)),
+            url("../images/bg-ink-b-tall.jpg");
+        background-position: center top;
+    }
+
+    #process.section-dark {
+        background-image:
+            linear-gradient(180deg, rgba(250, 244, 232, 0.84), rgba(246, 236, 220, 0.90)),
+            url("../images/bg-ink-c-tall.jpg");
+        background-position: center top;
+    }
+}
