@@ -380,7 +380,7 @@ document.addEventListener('DOMContentLoaded', function () {
             .to('.hero-scroll', { opacity: 1, duration: 0.8, ease: 'power2.out' }, '-=0.1');
 
         // Hero 数字计数
-        document.querySelectorAll('.hero-stat-num').forEach(function (el) {
+        document.querySelectorAll('.hero-stats [data-count]').forEach(function (el) {
             var target = parseInt(el.getAttribute('data-count'));
             if (!target) return;
             var obj = { val: 0 };

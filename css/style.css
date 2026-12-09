@@ -3381,3 +3381,58 @@ body.lightbox-open {
     .adv-item h3 { font-size: 19px; }
     .adv-item p { font-size: 15px; line-height: 1.8; }
 }
+/* ===== 首屏数字：单位与数字同行 ===== */
+.hero-stat-num {
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+}
+
+.hero-stat-num .stat-unit {
+    font-size: 0.42em;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--gold-light);
+}
+
+@media (max-width: 768px) {
+    .hero-stat-num {
+        justify-content: center;
+    }
+
+    .hero-stat-num .stat-unit {
+        font-size: 0.5em;
+    }
+}
+
+/* ===== 全站最小号小字整体 +1 ===== */
+@media (min-width: 769px) {
+    .case-meta span { font-size: 12px; }
+    .case-hint { font-size: 13px; }
+    .case-loc { font-size: 14px; }
+    .scheme-badge,
+    .case-tag { font-size: 12px; }
+    .film-meta { font-size: 12px; }
+    .cases-note { font-size: 13px; }
+    .lightbox-counter,
+    .lightbox-sub { font-size: 13px; }
+    .service-num { font-size: 13px; }
+    .process-num { font-size: 14px; }
+    .footer-col h4 { font-size: 13px; }
+    .section-dark .service-num { font-size: 13px; }
+}
+
+@media (max-width: 768px) {
+    .case-meta span { font-size: 12px; }
+    .case-hint { font-size: 13px; }
+    .case-loc { font-size: 13px; }
+    .scheme-badge,
+    .case-tag { font-size: 11px; }
+    .film-meta { font-size: 11px; }
+    .cases-note { font-size: 12px; }
+    .lightbox-counter,
+    .lightbox-sub { font-size: 12px; }
+    .service-num { font-size: 12px; }
+    .process-num { font-size: 13px; }
+    .footer-col h4 { font-size: 12px; }
+}
