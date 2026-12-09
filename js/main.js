@@ -401,7 +401,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // 通用 ScrollTrigger 动画配置
         var scrollAnims = [
-            { sel: '.trust-item', trigger: '.trust-banner', from: { opacity: 0, y: 20 }, stagger: 0.1 },
             { sel: '.about-narrative p', trigger: '.about-narrative', from: { opacity: 0, y: 30 }, stagger: 0.15 },
             { sel: '.highlight-card', trigger: '.about-highlights', from: { opacity: 0, scale: 0.9 }, stagger: 0.1, ease: 'back.out(1.7)' },
             { sel: '.service-card', trigger: '.services-grid', from: { opacity: 0, y: 40 }, stagger: 0.08 },
@@ -483,7 +482,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // 给所有区块添加淡入效果
         var animateEls = document.querySelectorAll(
-            '.service-card, .case-card, .scheme-card, .adv-item, .process-item, .testi-card, .faq-item, .highlight-card, .trust-item, .film-frame'
+            '.service-card, .case-card, .scheme-card, .adv-item, .process-item, .testi-card, .faq-item, .highlight-card, .film-frame'
         );
         animateEls.forEach(function (el) {
             el.style.opacity = '0';
